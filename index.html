@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rock Paper Scissors</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-area">
+    <header>
+      <h1>Rock Paper Scissors</h1>
+    </header>
+    
+    <div class="score-board">
+      <div class="score-block player-score-block">
+        <p class="score-label">Player</p>
+        <p id="user-score" class="score-number">0</p>
+      </div>
+      <div class="score-block comp-score-block">
+        <p class="score-label">Computer</p>
+        <p id="comp-score" class="score-number">0</p>
+      </div>
+    </div>
+
+    <div class="msg-banner banner-default">
+      <h2 id="msg-main">Play your move</h2>
+      <p id="msg-details"></p>
+    </div>
+
+    <div class="choices-container">
+      <div class="choice rock-choice" id="rock">
+        <img src="./images/rock.png" alt="Rock" />
+      </div>
+      <div class="choice paper-choice" id="paper">
+        <img src="./images/paper.png" alt="Paper" />
+      </div>
+      <div class="choice scissors-choice" id="scissors">
+        <img src="./images/scissors.png" alt="Scissors" />
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="reset-btn" class="btn-blush">Reset Game</button>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
